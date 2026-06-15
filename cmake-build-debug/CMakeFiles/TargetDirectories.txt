@@ -1,0 +1,3 @@
+/Users/ertugrulsarikaya/Desktop/Projects/Image Filter-Storage System/b2220356082 (7)/cmake-build-debug/CMakeFiles/b2220356082__7_.dir
+/Users/ertugrulsarikaya/Desktop/Projects/Image Filter-Storage System/b2220356082 (7)/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/ertugrulsarikaya/Desktop/Projects/Image Filter-Storage System/b2220356082 (7)/cmake-build-debug/CMakeFiles/rebuild_cache.dir
